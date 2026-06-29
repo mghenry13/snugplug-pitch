@@ -135,6 +135,8 @@
   .pcard li{font-size:13.5px;line-height:1.4;display:flex;gap:9px;color:rgba(22,20,15,0.72)}
   .pcard li::before{content:"✺";color:var(--accent)}
   .also{margin-top:20px;font-family:var(--mono);font-size:12px;letter-spacing:0.1em;color:rgba(22,20,15,0.6)}
+  .permo{font-size:0.42em;font-weight:800;letter-spacing:-0.01em;color:rgba(22,20,15,0.45)}
+  .dark .permo{color:rgba(242,239,231,0.45)}
   /* chrome */
   .bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 7cqw;z-index:20;color:var(--ink);transition:color .3s ease}
   .bar.on-dark{color:var(--paper)}
@@ -161,7 +163,7 @@
 </head>
 <body>
 <div class="stage">
-<div class="bar"><span class="wm">TENFOLD<i>*</i></span><span class="count"><b id="cur">01</b> / <span id="total">25</span></span></div>
+<div class="bar"><span class="wm">TENFOLD<i>*</i></span><span class="count"><b id="cur">01</b> / <span id="total">30</span></span></div>
 
 <div class="deck">
   <div class="track" id="track">
@@ -298,8 +300,8 @@
     </section>
 
     <section class="slide">
-      <div class="eyebrow">Meet the studio</div>
-      <h2>How <span class="accent">this works.</span></h2>
+      <div class="eyebrow">The model</div>
+      <h2>A whole studio. <span class="accent">One person.</span></h2>
       <p class="lede">Tenfold is an AI-native creative studio. Instead of a shoot, a crew, and a three-week timeline, I run creative through AI systems — turning one idea into dozens of production-ready assets, fast.</p>
       <div class="grid g3">
         <div class="cell"><h3>A studio in one person.</h3><p>Premium ad creative, owned end to end — no vendors to juggle.</p></div>
@@ -461,8 +463,20 @@
       </div>
     </section>
 
-    <!-- 16 — PRICING -->
-    <section class="slide dim">
+    <!-- DIVIDER — THE INVESTMENT -->
+    <section class="slide divider">
+      <svg class="divicon" viewBox="0 0 40 40" aria-hidden="true">
+        <ellipse cx="20" cy="28" rx="13" ry="5.5" fill="#16140f"/>
+        <ellipse cx="20" cy="20.5" rx="13" ry="5.5" fill="#16140f"/>
+        <ellipse cx="20" cy="13" rx="13" ry="5.5" fill="#f2efe7"/>
+      </svg>
+      <div class="eyebrow">Part 06</div>
+      <h2>The investment.</h2>
+      <p class="lede">Two ways to start — and why it's a subscription, not a one-off.</p>
+    </section>
+
+    <!-- PRICING — OVERVIEW -->
+    <section class="slide">
       <div class="eyebrow">Pricing</div>
       <h2>Two ways to <span class="accent">start.</span></h2>
       <div class="price">
@@ -491,6 +505,52 @@
       <div class="also">TikTok Shop &amp; creator management can layer on once content's proven · Ready to start July 1</div>
     </section>
 
+    <!-- PRICING — WHY A SUBSCRIPTION -->
+    <section class="slide dark">
+      <div class="eyebrow">Why a subscription</div>
+      <h2>Creative is <span class="accent">consumable.</span></h2>
+      <p class="lede">Run the same ad and it burns out — clicks fall, costs climb. Meanwhile Meta's new Andromeda engine rewards the opposite: a constant stream of fresh, varied creative.</p>
+      <div class="grid g3">
+        <div class="cell"><h3>Ads fatigue</h3><p>The same creative decays fast — CTR drops, CPM climbs. The feed always needs the next thing.</p></div>
+        <div class="cell"><h3>Andromeda rewards variety</h3><p>Meta's AI now gives every distinct creative its own shot at the auction. More fresh angles, more reach.</p></div>
+        <div class="cell"><h3>Always-on, not one-off</h3><p>A monthly engine keeps it fed — 30–50 new assets every month, not a project that ends.</p></div>
+      </div>
+      <div class="foot">Creative volume is now the #1 performance lever — ahead of targeting.</div>
+    </section>
+
+    <!-- PRICING — $3,000 DEEP DIVE -->
+    <section class="slide dim">
+      <div class="eyebrow">Option one · Content Execution</div>
+      <h2 class="accent">$3,000<span class="permo">/mo</span></h2>
+      <p class="lede">For when you've already got the direction — you or your agency set the briefs, I bring the production muscle.</p>
+      <div class="grid g2">
+        <div class="cell"><h3>Organic + paid creative</h3><p>Ad-ready statics and video for Meta and TikTok, locked to your brand.</p></div>
+        <div class="cell"><h3>~30–50 assets a month</h3><p>Enough volume to actually feed the algorithm and keep testing.</p></div>
+        <div class="cell"><h3>You set the briefs</h3><p>I execute against your concepts, references, and use cases.</p></div>
+        <div class="cell"><h3>One owner, fast turns</h3><p>24–72 hrs for simple assets, 3–5 days for complex. Revisions until it's right.</p></div>
+      </div>
+    </section>
+
+    <!-- PRICING — $5,000 DEEP DIVE -->
+    <section class="slide">
+      <div class="eyebrow">Option two · Recommended</div>
+      <h2 class="accent">$5,000<span class="permo">/mo</span></h2>
+      <p class="lede">For when you want someone owning the creative thinking — not just making what they're handed.</p>
+      <div class="grid g2">
+        <div class="cell"><h3>Everything in Content Execution</h3><p>All the production above, plus the strategy driving it.</p></div>
+        <div class="cell"><h3>I research + concept</h3><p>Net-new angles and scroll-stopping hooks — not just briefs filled.</p></div>
+        <div class="cell"><h3>A concept per buyer</h3><p>Tailored creative for travelers, cafés, renters, and businesses.</p></div>
+        <div class="cell"><h3>Category + competitive strategy</h3><p>We study what's winning in the space and out-create it.</p></div>
+      </div>
+    </section>
+
+    <!-- PRICING — WHY $5K FOR YOU -->
+    <section class="slide dim">
+      <div class="eyebrow">My honest recommendation</div>
+      <h2>For SnugPlug, I'd go <span class="accent">$5k.</span></h2>
+      <p class="lede">You've never tested truly high-quality ad creative — or tested it by persona. The $5k tier is where I'd spend real, strategic time picking the directions worth testing for each of your buyers, instead of guessing.</p>
+    </section>
+
     <!-- NEXT STEPS + CAPACITY -->
     <!-- DOWN THE ROAD — WEBSITE / LANDING PAGES -->
     <section class="slide dark">
@@ -513,23 +573,28 @@
       </div>
     </section>
 
-    <!-- CLOSE — LET ME PROVE IT -->
-    <section class="slide dark">
+    <!-- CLOSE — LET ME PROVE IT + NEXT STEPS -->
+    <section class="slide">
       <div class="eyebrow">Your move</div>
       <h2>Let me <span class="accent">prove it.</span></h2>
-      <p class="lede">I'd rather show you than tell you. Give me a few days and I'll make you sample content — free — so you can see exactly what I'm capable of.</p>
-    </section>
-
-    <!-- NEXT STEPS — FINAL -->
-    <section class="slide">
-      <div class="eyebrow">Next steps</div>
-      <h2>Where we go from here.</h2>
+      <p class="lede">I'd rather show you than tell you — give me a few days and I'll make you sample content, free. Here's how we start:</p>
       <div class="steps">
         <div class="step"><span class="sn">1</span><h3>Start a group chat</h3><p>An easy, direct line between us.</p></div>
         <div class="step"><span class="sn">2</span><h3>I send sample content</h3><p>Plus my honest take on how we'd work together.</p></div>
         <div class="step"><span class="sn">3</span><h3>Start July 1</h3><p>Clean break, content live for the new month.</p></div>
       </div>
       <div class="url">tenfoldstudio.agency</div>
+    </section>
+
+    <!-- OPEN QUESTIONS — FINAL -->
+    <section class="slide dark">
+      <div class="eyebrow">Before we kick off</div>
+      <h2>Three things to <span class="accent">nail down.</span></h2>
+      <div class="grid g3">
+        <div class="cell"><span class="tag">Q1</span><h3>Organic or paid — which leads?</h3><p>It sets the asset mix and what I build first.</p></div>
+        <div class="cell"><span class="tag">Q2</span><h3>$3,000 or $5,000?</h3><p>Execution on your briefs, or full creative strategy + ideation?</p></div>
+        <div class="cell"><span class="tag">Q3</span><h3>What questions do you have?</h3><p>Anything to clear up before we kick off.</p></div>
+      </div>
     </section>
 
   </div>
